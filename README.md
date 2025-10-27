@@ -2,8 +2,6 @@
 
 Its a Project related to Books management for a Libraries 📜.
 
-**_NOTE : This isn't an Ecommerce Website (There is no Payment System here)_**
-
 FrontEnd is divided into two parts (ADMIN && CLIENT)
 
 ADMIN can do -  
@@ -30,22 +28,9 @@ CLIENT can do -
 4. Using MongoDB: v6.0.6
    Using Mongosh: v2.0.2
 
-## Demo
-
-![](https://mraalu.pythonanywhere.com/media/project/LMS.gif)
-
-## Documentation
-
-You can find the Documentation inside /docs/ folder
-![](./docs/LMS.pdf)
-
 ## How to run Project locally :
 
 1. Clone the project
-
-```bash
-  git clone git@github.com:MrAalu/LibraryManagementSystem_MERN.git
-```
 
 2. Goto Both 'Frontend' and 'Backend' folder
 
